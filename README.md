@@ -9,6 +9,19 @@ a pale blue-grey accent, Inter for text and Manrope for display type. The home,
 shop and product pages use a scroll-driven motion layer with a sticky hero
 scene, a ticker band, big display type and reveal-on-scroll sections.
 
+## Preview
+
+Screenshots from a 1440 px desktop window and a 390 px mobile window. The
+motion is a still image here. Run the site locally to see it move.
+
+| | |
+| --- | --- |
+| ![Home page hero with the large headline](screenshots/home-hero.png) | ![Home page product cards that fan out on scroll](screenshots/home-scroll-cards.png) |
+| ![Home page manifesto with words lit up on scroll](screenshots/home-manifesto.png) | ![Home page finale with the oversized wordmark](screenshots/home-finale.png) |
+| ![Shop page with large title, ticker band and product grid](screenshots/shop.png) | ![Product page with large title, gallery and buy panel](screenshots/product.png) |
+| ![Product page ticker band and revealed section](screenshots/product-section.png) | ![Product page on mobile](screenshots/product-mobile.png) |
+| ![Home page on mobile](screenshots/home-mobile.png) | |
+
 ## Run it locally
 
 You need [Node.js](https://nodejs.org/) (any recent version). From the project
@@ -65,6 +78,7 @@ always resolve.
 │   │   ├── data.js      product catalogue and review data
 │   │   └── app.js       header, footer, cart, wishlist, filters, checkout, motion
 │   └── img/             product and editorial photos
+├── screenshots/         preview images used in this README
 ├── .serve.cjs           local static server
 └── README.md
 ```
