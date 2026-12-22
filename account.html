@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your account — NEXORA</title>
+  <meta name="description" content="Manage your NEXORA profile, addresses, orders, payments and preferences.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/system.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/motion.css">
+</head>
+<body data-page="account">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="appHeader"></div>
+
+  <main id="main">
+    <div class="page-head">
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          <span aria-current="page">Account</span>
+        </nav>
+        <div class="page-head__row">
+          <div>
+            <h1>Your account</h1>
+            <p>Profile, addresses, orders and preferences.</p>
+          </div>
+          <span class="badge badge--ok">Member since 2022</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container account-layout">
+      <nav class="account-nav" aria-label="Account sections">
+        <div class="account-nav__user">
+          <span class="account-avatar">AR</span>
+          <div><strong>Alex Rivera</strong><span>alex.rivera@example.com</span></div>
+        </div>
+        <a href="#profile" data-account-tab="profile" class="is-active">
+          Personal information
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#addresses" data-account-tab="addresses">
+          Saved addresses
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#orders" data-account-tab="orders">
+          Order history
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </a>
+        <a href="tracking.html">Order tracking
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </a>
+        <a href="wishlist.html">Wishlist
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#payment" data-account-tab="payment">
+          Payment preferences
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#settings" data-account-tab="settings">
+          Account settings
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </a>
+        <div class="account-nav__sep"></div>
+        <a href="login.html">Log out
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 5h4v14h-4M11 8l-4 4 4 4M7 12h9"/></svg>
+        </a>
+      </nav>
+
+      <div>
+        <!-- Profile -->
+        <section class="account-pane is-active" id="pane-profile" aria-label="Personal information">
+          <h2>Personal information</h2>
+          <p>Keep these details current so delivery is smooth.</p>
+          <form class="panel" data-form="account">
+            <div class="form-grid">
+              <div class="field">
+                <label for="accFirst">First name</label>
+                <input class="input" id="accFirst" value="Alex">
+              </div>
+              <div class="field">
+                <label for="accLast">Last name</label>
+                <input class="input" id="accLast" value="Rivera">
+              </div>
+              <div class="field">
+                <label for="accEmail">Email address</label>
+                <input class="input" id="accEmail" type="email" value="alex.rivera@example.com">
+              </div>
+              <div class="field">
+                <label for="accPhone">Phone number</label>
+                <input class="input" id="accPhone" type="tel" value="+1 415 555 0132">
+              </div>
+              <div class="field">
+                <label for="accDob">Date of birth</label>
+                <input class="input" id="accDob" type="date" value="1991-04-18">
+              </div>
+              <div class="field">
+                <label for="accLang">Language</label>
+                <select class="select" id="accLang">
+                  <option>English (US)</option>
+                  <option>English (UK)</option>
+                  <option>Dansk</option>
+                  <option>Deutsch</option>
+                </select>
+              </div>
+            </div>
+            <div class="row gap-12">
+              <button class="btn btn--primary" type="submit">Save changes</button>
+              <button class="btn btn--secondary" type="reset">Cancel</button>
+            </div>
+          </form>
+          <div class="panel">
+            <div class="panel__head"><h4>Password</h4><span class="tiny muted">Last changed 4 months ago</span></div>
+            <p class="body-sm" style="margin:0">Use at least 10 characters, with a number and a symbol.</p>
+            <div class="row gap-12">
+              <button class="btn btn--secondary btn--sm" type="button" data-toast="Password reset email sent">Change password</button>
+              <button class="btn btn--ghost btn--sm" type="button" data-toast="Two-factor setup opens here">Enable two-factor authentication</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Addresses -->
+        <section class="account-pane" id="pane-addresses" aria-label="Saved addresses">
+          <h2>Saved addresses</h2>
+          <p>Two addresses on file. The default is used at checkout.</p>
+          <div class="addr-grid">
+            <div class="addr-card is-default">
+              <span class="badge badge--ok addr-card__tag">Default</span>
+              <strong>Alex Rivera</strong>
+              <span>1200 Market Street, Apt 4B</span>
+              <span>San Francisco, California 94103</span>
+              <span>United States</span>
+              <span class="tiny muted">+1 415 555 0132</span>
+              <div class="addr-card__actions">
+                <button type="button" data-toast="Edit address form opens here">Edit</button>
+                <button type="button" data-toast="Address removed">Remove</button>
+              </div>
+            </div>
+            <div class="addr-card">
+              <strong>Alex Rivera — Studio</strong>
+              <span>48 Vesterbrogade</span>
+              <span>Copenhagen 1620</span>
+              <span>Denmark</span>
+              <span class="tiny muted">+45 30 12 44 90</span>
+              <div class="addr-card__actions">
+                <button type="button" data-toast="Set as default address">Set as default</button>
+                <button type="button" data-toast="Edit address form opens here">Edit</button>
+              </div>
+            </div>
+            <button class="addr-card" type="button" style="justify-content:center;align-items:center;gap:10px;min-height:180px;border-style:dashed" data-toast="New address form opens here">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+              <strong>Add a new address</strong>
+            </button>
+          </div>
+        </section>
+
+        <!-- Orders -->
+        <section class="account-pane" id="pane-orders" aria-label="Order history">
+          <h2>Order history</h2>
+          <p>Three orders in the last twelve months.</p>
+
+          <article class="order-card">
+            <div class="order-card__head">
+              <div><span>Order</span><strong>NX-2026-4471</strong></div>
+              <div><span>Placed</span><strong>2 Dec 2026</strong></div>
+              <div><span>Total</span><strong>$598.20</strong></div>
+              <span class="badge badge--ok">In transit</span>
+            </div>
+            <div class="order-card__items">
+              <img src="assets/img/headphones.jpg" alt="Aura One Headphones">
+              <img src="assets/img/earbuds.jpg" alt="Aura Buds Pro">
+            </div>
+            <div class="order-card__foot">
+              <span class="tiny muted">Arrives Thursday, 18 December</span>
+              <div class="row gap-12">
+                <a class="btn btn--secondary btn--sm" href="tracking.html">Track order</a>
+                <button class="btn btn--primary btn--sm" type="button" data-toast="Invoice downloaded">View invoice</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="order-card">
+            <div class="order-card__head">
+              <div><span>Order</span><strong>NX-2026-3182</strong></div>
+              <div><span>Placed</span><strong>14 Aug 2026</strong></div>
+              <div><span>Total</span><strong>$319.60</strong></div>
+              <span class="badge">Delivered</span>
+            </div>
+            <div class="order-card__items">
+              <img src="assets/img/speaker.jpg" alt="Tempo Home Speaker">
+            </div>
+            <div class="order-card__foot">
+              <span class="tiny muted">Delivered 17 Aug 2026</span>
+              <div class="row gap-12">
+                <a class="btn btn--secondary btn--sm" href="product.html?id=tempo-home">Buy again</a>
+                <button class="btn btn--ghost btn--sm" type="button" data-toast="Return started">Start a return</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="order-card">
+            <div class="order-card__head">
+              <div><span>Order</span><strong>NX-2026-2044</strong></div>
+              <div><span>Placed</span><strong>22 Feb 2026</strong></div>
+              <div><span>Total</span><strong>$195.40</strong></div>
+              <span class="badge">Delivered</span>
+            </div>
+            <div class="order-card__items">
+              <img src="assets/img/keyboard.jpg" alt="Slate Keyboard">
+            </div>
+            <div class="order-card__foot">
+              <span class="tiny muted">Delivered 25 Feb 2026</span>
+              <div class="row gap-12">
+                <a class="btn btn--secondary btn--sm" href="product.html?id=slate-keyboard">Buy again</a>
+                <button class="btn btn--ghost btn--sm" type="button" data-toast="Invoice downloaded">View invoice</button>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- Payment -->
+        <section class="account-pane" id="pane-payment" aria-label="Payment preferences">
+          <h2>Payment preferences</h2>
+          <p>Cards are tokenised. NEXORA never stores the full number.</p>
+          <div class="panel">
+            <div class="panel__head">
+              <h4>Saved cards</h4>
+              <button class="btn btn--secondary btn--sm" type="button" data-toast="Add card form opens here">Add card</button>
+            </div>
+            <div class="pref-row">
+              <div class="pref-row__text"><strong>Visa ending 4242</strong><span>Expires 04/29 · default card</span></div>
+              <div class="row gap-12"><span class="badge badge--ok">Default</span><button class="tiny textlink" type="button" data-toast="Card removed">Remove</button></div>
+            </div>
+            <div class="pref-row">
+              <div class="pref-row__text"><strong>Mastercard ending 8811</strong><span>Expires 11/27</span></div>
+              <div class="row gap-12"><button class="tiny textlink" type="button" data-toast="Set as default card">Set default</button><button class="tiny textlink" type="button" data-toast="Card removed">Remove</button></div>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="panel__head"><h4>Preferences</h4></div>
+            <div class="pref-row">
+              <div class="pref-row__text"><strong>Save new cards securely</strong><span>Tokenised with your bank.</span></div>
+              <label class="switch"><input type="checkbox" checked aria-label="Save new cards securely"><span class="sr-only">Toggle</span></label>
+            </div>
+            <div class="pref-row">
+              <div class="pref-row__text"><strong>Express checkout</strong><span>Skip payment entry on your next order.</span></div>
+              <label class="switch"><input type="checkbox" checked aria-label="Express checkout"><span class="sr-only">Toggle</span></label>
+            </div>
+          </div>
+        </section>
+
+        <!-- Settings -->
+        <section class="account-pane" id="pane-settings" aria-label="Account settings">
+          <h2>Account settings</h2>
+          <p>Notifications, privacy and data.</p>
+          <div class="panel">
+            <div class="pref-row">
+              <div class="pref-row__text"><strong>Order and delivery updates</strong><span>Email and SMS about orders in progress.</span></div>
+              <label class="switch"><input type="checkbox" checked aria-label="Order updates"></label>
+            </div>
+            <div class="pref-row">
+              <div class="pref-row__text"><strong>NEXORA Notes newsletter</strong><span>Monthly. New releases and studio notes.</span></div>
+              <label class="switch"><input type="checkbox" checked aria-label="Newsletter"></label>
+            </div>
+            <div class="pref-row">
+              <div class="pref-row__text"><strong>Product care reminders</strong><span>When it is time to replace a part or a battery.</span></div>
+              <label class="switch"><input type="checkbox" aria-label="Care reminders"></label>
+            </div>
+            <div class="pref-row">
+              <div class="pref-row__text"><strong>Share usage analytics</strong><span>Anonymous data that helps us fix issues.</span></div>
+              <label class="switch"><input type="checkbox" aria-label="Usage analytics"></label>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="panel__head"><h4>Your data</h4></div>
+            <p class="body-sm" style="margin:0">Download a copy of your account data, or close your account. Closing removes order history after 30 days.</p>
+            <div class="row gap-12 wrap">
+              <button class="btn btn--secondary btn--sm" type="button" data-toast="Data export requested">Request data export</button>
+              <button class="btn btn--ghost btn--sm" type="button" data-toast="Account closure flow opens here">Close account</button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div id="appFooter"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

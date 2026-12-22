@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in — NEXORA</title>
+  <meta name="description" content="Sign in to your NEXORA account or create one. See orders, addresses and saved products.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/system.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/motion.css">
+</head>
+<body data-page="auth">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="appHeader"></div>
+
+  <main id="main">
+    <div class="auth">
+      <aside class="auth__visual">
+        <img src="assets/img/editorial.jpg" alt="A quiet desk with NEXORA products by a window" loading="lazy">
+        <div class="auth__visual-copy">
+          <span class="eyebrow" style="color:rgba(255,255,255,.6)">NEXORA account</span>
+          <h2>Your products, kept in one place.</h2>
+          <p>Order history, saved addresses and warranty details, without a password reset every season.</p>
+        </div>
+      </aside>
+
+      <div class="auth__panel">
+        <form class="auth__form" id="authForm" novalidate>
+          <h1 id="authTitle">Welcome back</h1>
+          <p>Sign in to see orders, saved addresses and your wishlist.</p>
+
+          <div class="auth-tabs" role="tablist" aria-label="Sign in or create account">
+            <button type="button" data-auth-tab="signin" class="is-active" role="tab" aria-selected="true">Sign in</button>
+            <button type="button" data-auth-tab="signup" role="tab" aria-selected="false">Create account</button>
+          </div>
+
+          <div class="field" data-signup-only hidden>
+            <label for="authName">Full name</label>
+            <input class="input" id="authName" name="name" placeholder="Alex Rivera" autocomplete="name">
+          </div>
+
+          <div class="field">
+            <label for="authEmail">Email address</label>
+            <input class="input" id="authEmail" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+            <span class="field__error">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.3h.01"/></svg>
+              Enter a valid email address.
+            </span>
+          </div>
+
+          <div class="field">
+            <label for="authPassword">Password</label>
+            <input class="input" id="authPassword" name="password" type="password" placeholder="At least 8 characters" autocomplete="current-password" minlength="8" required>
+            <span class="field__error">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.3h.01"/></svg>
+              Use at least 8 characters.
+            </span>
+          </div>
+
+          <div class="row between wrap gap-12">
+            <label class="check"><input type="checkbox" checked> Keep me signed in</label>
+            <a class="tiny textlink" href="contact.html">Forgot password?</a>
+          </div>
+
+          <button class="btn btn--primary btn--block btn--lg" id="authSubmit" type="submit">Sign in</button>
+
+          <div class="auth-divider">or continue with</div>
+          <div class="social-btns">
+            <button class="btn btn--secondary" type="button" data-toast="Google sign-in opens here">Google</button>
+            <button class="btn btn--secondary" type="button" data-toast="Apple sign-in opens here">Apple</button>
+          </div>
+
+          <p class="auth__foot">Protected by two-factor authentication and TLS encryption. <a href="#">Privacy policy</a></p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <div id="appFooter"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

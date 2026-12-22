@@ -1,0 +1,7 @@
+# Local preview screenshots and tool state
+shots/
+.freebuff/
+
+# System files
+.DS_Store
+Thumbs.db

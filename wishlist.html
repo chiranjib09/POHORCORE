@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your wishlist — NEXORA</title>
+  <meta name="description" content="Products you saved at NEXORA. Move them to your bag when you are ready.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/system.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/motion.css">
+</head>
+<body data-page="wishlist">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="appHeader"></div>
+
+  <main id="main">
+    <div class="page-head">
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          <span aria-current="page">Wishlist</span>
+        </nav>
+        <div class="page-head__row">
+          <div>
+            <h1>Wishlist</h1>
+            <p>Saved pieces are kept for 90 days. Move them to your bag when the time is right.</p>
+          </div>
+          <a class="link-underline" href="shop.html">Continue shopping</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="wishlist-grid" id="wishGrid"></div>
+
+      <div class="empty-state" id="wishEmpty" hidden style="margin-block:32px 96px">
+        <span class="empty-state__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-9.4A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7.5 3C19.5 15.4 12 20 12 20Z"/></svg>
+        </span>
+        <h4>Nothing saved yet</h4>
+        <p>Tap the heart on any product to keep it here. Your wishlist syncs with your account.</p>
+        <a class="btn btn--primary" href="shop.html">Browse products</a>
+      </div>
+
+      <section class="section-tight" style="border-top:1px solid var(--line);padding-bottom:96px">
+        <div class="section-head">
+          <div class="section-head__text">
+            <span class="eyebrow">You may also like</span>
+            <h2>Considered additions.</h2>
+          </div>
+          <a class="link-underline" href="shop.html?collection=bestsellers">Best sellers</a>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-card__media">
+              <a href="product.html?id=rise-stand" aria-label="View Rise Charging Stand"></a>
+              <img src="assets/img/stand.jpg" alt="Rise Charging Stand" loading="lazy">
+              <div class="product-card__badges"><span class="badge">Desk</span></div>
+              <button class="wish-btn" data-wish="rise-stand" aria-label="Save Rise Charging Stand to wishlist" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-9.4A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7.5 3C19.5 15.4 12 20 12 20Z"/></svg>
+              </button>
+              <div class="product-card__actions">
+                <button class="btn btn--primary" data-add="rise-stand" data-color="Silver">Add to cart</button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__meta"><span class="product-card__cat">Accessories</span><span class="rating"><span data-stars="5"></span><span class="rating__value">4.7</span></span></div>
+              <h4 class="product-card__name"><a href="product.html?id=rise-stand">Rise Charging Stand</a></h4>
+              <span class="product-card__spec">15W Qi2 · Machined aluminium</span>
+              <div class="product-card__foot"><span class="price">$89.00</span></div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-card__media">
+              <a href="product.html?id=tempo-home" aria-label="View Tempo Home Speaker"></a>
+              <img src="assets/img/speaker.jpg" alt="Tempo Home Speaker" loading="lazy">
+              <div class="product-card__badges"><span class="badge">Bestseller</span></div>
+              <button class="wish-btn" data-wish="tempo-home" aria-label="Save Tempo Home Speaker to wishlist" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-9.4A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7.5 3C19.5 15.4 12 20 12 20Z"/></svg>
+              </button>
+              <div class="product-card__actions">
+                <button class="btn btn--primary" data-add="tempo-home" data-color="Stone">Add to cart</button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__meta"><span class="product-card__cat">Smart Home</span><span class="rating"><span data-stars="5"></span><span class="rating__value">4.8</span></span></div>
+              <h4 class="product-card__name"><a href="product.html?id=tempo-home">Tempo Home Speaker</a></h4>
+              <span class="product-card__spec">Room-aware sound · Wi-Fi 6</span>
+              <div class="product-card__foot"><span class="price">$299.00</span></div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-card__media">
+              <a href="product.html?id=slate-keyboard" aria-label="View Slate Keyboard"></a>
+              <img src="assets/img/keyboard.jpg" alt="Slate Keyboard" loading="lazy">
+              <div class="product-card__badges"><span class="badge">New</span></div>
+              <button class="wish-btn" data-wish="slate-keyboard" aria-label="Save Slate Keyboard to wishlist" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-9.4A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7.5 3C19.5 15.4 12 20 12 20Z"/></svg>
+              </button>
+              <div class="product-card__actions">
+                <button class="btn btn--primary" data-add="slate-keyboard" data-color="Off-white">Add to cart</button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__meta"><span class="product-card__cat">Accessories</span><span class="rating"><span data-stars="5"></span><span class="rating__value">4.9</span></span></div>
+              <h4 class="product-card__name"><a href="product.html?id=slate-keyboard">Slate Keyboard</a></h4>
+              <span class="product-card__spec">Low-profile · Hot-swappable</span>
+              <div class="product-card__foot"><span class="price">$179.00</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="appFooter"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

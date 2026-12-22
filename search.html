@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search — NEXORA</title>
+  <meta name="description" content="Search the NEXORA collection by product, category or feature.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/system.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/motion.css">
+</head>
+<body data-page="search">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="appHeader"></div>
+
+  <main id="main">
+    <div class="container" style="padding-block:32px 0">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        <span aria-current="page">Search</span>
+      </nav>
+
+      <form class="search-field" id="searchPageForm" style="margin-top:28px;max-width:760px" role="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+        <input type="search" id="searchPageInput" placeholder="Search headphones, watch, speaker…" aria-label="Search products">
+        <button class="btn btn--primary btn--sm" type="submit">Search</button>
+      </form>
+
+      <div class="row between wrap gap-16" style="margin-top:32px;padding-bottom:16px;border-bottom:1px solid var(--line)">
+        <div>
+          <h1 id="searchTitle" style="font-size:clamp(26px,3vw,36px)">Search NEXORA</h1>
+          <p class="tiny muted" id="searchCount">8 products found</p>
+        </div>
+        <div class="row gap-8 wrap">
+          <span class="tiny muted">Popular:</span>
+          <a class="chip" href="search.html?q=headphones">Headphones</a>
+          <a class="chip" href="search.html?q=earbuds">Earbuds</a>
+          <a class="chip" href="search.html?q=watch">Watch</a>
+          <a class="chip" href="search.html?q=speaker">Speaker</a>
+        </div>
+      </div>
+
+      <div class="shop__results" style="padding-bottom:48px">
+        <div class="product-grid" id="searchResults"></div>
+        <div class="empty-state" id="searchEmpty" hidden>
+          <span class="empty-state__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+          </span>
+          <h4>No results for that search</h4>
+          <p>Try a shorter word, a category name, or one of the popular searches above.</p>
+          <div class="row gap-12 wrap" style="justify-content:center">
+            <a class="btn btn--primary" href="shop.html">Browse all products</a>
+            <a class="btn btn--secondary" href="contact.html">Ask support</a>
+          </div>
+        </div>
+      </div>
+
+      <section class="section-tight" style="border-top:1px solid var(--line)">
+        <div class="section-head">
+          <div class="section-head__text">
+            <span class="eyebrow">Suggested</span>
+            <h2>Start with these.</h2>
+          </div>
+          <a class="link-underline" href="shop.html?collection=bestsellers">Best sellers</a>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-card__media">
+              <a href="product.html?id=aura-one" aria-label="View Aura One Headphones"></a>
+              <img src="assets/img/headphones.jpg" alt="Aura One Headphones" loading="lazy">
+              <div class="product-card__badges"><span class="badge badge--sale">−15%</span></div>
+              <button class="wish-btn" data-wish="aura-one" aria-label="Save Aura One to wishlist" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-9.4A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7.5 3C19.5 15.4 12 20 12 20Z"/></svg>
+              </button>
+              <div class="product-card__actions">
+                <button class="btn btn--primary" data-add="aura-one" data-color="Graphite">Add to cart</button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__meta"><span class="product-card__cat">Audio</span><span class="rating"><span data-stars="5"></span><span class="rating__value">4.9</span></span></div>
+              <h4 class="product-card__name"><a href="product.html?id=aura-one">Aura One Headphones</a></h4>
+              <span class="product-card__spec">Adaptive ANC · 40h battery</span>
+              <div class="product-card__foot"><span class="price">$549.00<span class="price__was">$649.00</span></span></div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-card__media">
+              <a href="product.html?id=halo-watch" aria-label="View Halo Watch"></a>
+              <img src="assets/img/watch.jpg" alt="Halo Watch" loading="lazy">
+              <div class="product-card__badges"><span class="badge badge--sale">−9%</span></div>
+              <button class="wish-btn" data-wish="halo-watch" aria-label="Save Halo Watch to wishlist" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-9.4A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7.5 3C19.5 15.4 12 20 12 20Z"/></svg>
+              </button>
+              <div class="product-card__actions">
+                <button class="btn btn--primary" data-add="halo-watch" data-color="Titanium">Add to cart</button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__meta"><span class="product-card__cat">Wearables</span><span class="rating"><span data-stars="5"></span><span class="rating__value">4.7</span></span></div>
+              <h4 class="product-card__name"><a href="product.html?id=halo-watch">Halo Watch</a></h4>
+              <span class="product-card__spec">Titanium case · 7-day battery</span>
+              <div class="product-card__foot"><span class="price">$389.00<span class="price__was">$429.00</span></span></div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-card__media">
+              <a href="product.html?id=aura-buds" aria-label="View Aura Buds Pro"></a>
+              <img src="assets/img/earbuds.jpg" alt="Aura Buds Pro" loading="lazy">
+              <div class="product-card__badges"><span class="badge">New</span></div>
+              <button class="wish-btn" data-wish="aura-buds" aria-label="Save Aura Buds Pro to wishlist" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-9.4A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7.5 3C19.5 15.4 12 20 12 20Z"/></svg>
+              </button>
+              <div class="product-card__actions">
+                <button class="btn btn--primary" data-add="aura-buds" data-color="Mist">Add to cart</button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__meta"><span class="product-card__cat">Audio</span><span class="rating"><span data-stars="5"></span><span class="rating__value">4.8</span></span></div>
+              <h4 class="product-card__name"><a href="product.html?id=aura-buds">Aura Buds Pro</a></h4>
+              <span class="product-card__spec">Adaptive ANC · 8h + 24h case</span>
+              <div class="product-card__foot"><span class="price">$229.00</span></div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-card__media">
+              <a href="product.html?id=tempo-home" aria-label="View Tempo Home Speaker"></a>
+              <img src="assets/img/speaker.jpg" alt="Tempo Home Speaker" loading="lazy">
+              <div class="product-card__badges"><span class="badge">Bestseller</span></div>
+              <button class="wish-btn" data-wish="tempo-home" aria-label="Save Tempo Home Speaker to wishlist" aria-pressed="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-9.4A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7.5 3C19.5 15.4 12 20 12 20Z"/></svg>
+              </button>
+              <div class="product-card__actions">
+                <button class="btn btn--primary" data-add="tempo-home" data-color="Stone">Add to cart</button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__meta"><span class="product-card__cat">Smart Home</span><span class="rating"><span data-stars="5"></span><span class="rating__value">4.8</span></span></div>
+              <h4 class="product-card__name"><a href="product.html?id=tempo-home">Tempo Home Speaker</a></h4>
+              <span class="product-card__spec">Room-aware sound · Wi-Fi 6</span>
+              <div class="product-card__foot"><span class="price">$299.00</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="appFooter"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

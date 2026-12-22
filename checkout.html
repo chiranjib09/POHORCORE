@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout — NEXORA</title>
+  <meta name="description" content="Secure NEXORA checkout: contact, shipping, delivery, payment and order review.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/system.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/motion.css">
+</head>
+<body data-page="checkout">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="appHeader"></div>
+
+  <main id="main">
+    <div class="page-head page-head--plain">
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          <a href="cart.html">Bag</a>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          <span aria-current="page">Checkout</span>
+        </nav>
+        <div class="page-head__row">
+          <div>
+            <h1>Checkout</h1>
+            <p>Five short steps. Your card details are encrypted and never stored.</p>
+          </div>
+          <a class="link-underline" href="cart.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"/></svg>
+            Back to bag
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <form class="container checkout" id="checkoutForm" novalidate autocomplete="on">
+      <div>
+        <ol class="steps" aria-label="Checkout progress">
+          <li class="step is-active"><span class="step__dot">1</span><span class="step__label">Contact</span></li>
+          <i class="step__line" aria-hidden="true"></i>
+          <li class="step"><span class="step__dot">2</span><span class="step__label">Shipping</span></li>
+          <i class="step__line" aria-hidden="true"></i>
+          <li class="step"><span class="step__dot">3</span><span class="step__label">Delivery</span></li>
+          <i class="step__line" aria-hidden="true"></i>
+          <li class="step"><span class="step__dot">4</span><span class="step__label">Payment</span></li>
+          <i class="step__line" aria-hidden="true"></i>
+          <li class="step"><span class="step__dot">5</span><span class="step__label">Review</span></li>
+        </ol>
+
+        <!-- Step 1 -->
+        <section class="checkout-pane is-active" aria-label="Contact information">
+          <h2>Contact information</h2>
+          <p>We only use these details for your order and delivery updates.</p>
+          <div class="form-grid">
+            <div class="field col-2">
+              <label for="email">Email address</label>
+              <input class="input" id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="email">
+              <span class="field__error">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.3h.01"/></svg>
+                Enter a valid email address.
+              </span>
+              <span class="field__hint">Your receipt and tracking link go here.</span>
+            </div>
+            <div class="field col-2">
+              <label for="phone">Phone number</label>
+              <input class="input" id="phone" name="phone" type="tel" placeholder="+1 415 555 0132" required autocomplete="tel" pattern="[0-9+()\- ]{7,}">
+              <span class="field__error">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.3h.01"/></svg>
+                Enter a phone number the courier can reach.
+              </span>
+            </div>
+            <label class="check col-2"><input type="checkbox" checked> Email me order updates and delivery notifications</label>
+          </div>
+          <div class="checkout-nav">
+            <a class="tiny textlink" href="login.html">Already have an account? Sign in</a>
+            <button class="btn btn--primary" type="button" data-next>Continue to shipping
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </section>
+
+        <!-- Step 2 -->
+        <section class="checkout-pane" aria-label="Shipping information">
+          <h2>Shipping address</h2>
+          <p>Use an address where someone can receive the parcel during the day.</p>
+          <div class="form-grid">
+            <div class="field col-2">
+              <label for="fullName">Full name</label>
+              <input class="input" id="fullName" name="fullName" placeholder="Alex Rivera" required autocomplete="name">
+              <span class="field__error">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.3h.01"/></svg>
+                Enter the full name for delivery.
+              </span>
+            </div>
+            <div class="field col-2">
+              <label for="address">Street address</label>
+              <input class="input" id="address" name="address" placeholder="1200 Market Street, Apt 4B" required autocomplete="street-address">
+              <span class="field__error">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.3h.01"/></svg>
+                Enter a street and number.
+              </span>
+            </div>
+            <div class="field">
+              <label for="city">City</label>
+              <input class="input" id="city" name="city" placeholder="San Francisco" required autocomplete="address-level2">
+              <span class="field__error">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.3h.01"/></svg>
+                Enter a city.
+              </span>
+            </div>
+            <div class="field">
+              <label for="state">State / region</label>
+              <input class="input" id="state" name="state" placeholder="California" required autocomplete="address-level1">
+              <span class="field__error">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.3h.01"/></svg>
+                Enter a state or region.
+              </span>
+            </div>
+            <div class="field">
+              <label for="postal">Postal code</label>
+              <input class="input" id="postal" name="postal" placeholder="94103" required autocomplete="postal-code" inputmode="numeric">
+              <span class="field__error">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.3h.01"/></svg>
+                Enter a postal code.
+              </span>
+            </div>
+            <div class="field">
+              <label for="country">Country</label>
+              <select class="select" id="country" name="country" required autocomplete="country-name">
+                <option value="United States">United States</option>
+                <option value="Canada">Canada</option>
+                <option value="United Kingdom">United Kingdom</option>
+                <option value="Denmark">Denmark</option>
+                <option value="Germany">Germany</option>
+                <option value="India">India</option>
+                <option value="Australia">Australia</option>
+              </select>
+            </div>
+            <label class="check col-2"><input type="checkbox" checked> Save this address to my account</label>
+          </div>
+          <div class="checkout-nav">
+            <button class="btn btn--secondary" type="button" data-prev>Back</button>
+            <button class="btn btn--primary" type="button" data-next>Continue to delivery
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </section>
+
+        <!-- Step 3 -->
+        <section class="checkout-pane" aria-label="Delivery method">
+          <h2>Delivery method</h2>
+          <p>Orders placed before 14:00 leave the studio the same day.</p>
+          <div class="radio-list">
+            <label class="radio-card is-checked">
+              <input type="radio" name="delivery" value="standard" checked>
+              <span class="radio-card__body">
+                <span class="radio-card__title">Standard delivery</span>
+                <span class="radio-card__sub">2–4 working days · free over $150</span>
+              </span>
+              <span class="radio-card__price">Free</span>
+            </label>
+            <label class="radio-card">
+              <input type="radio" name="delivery" value="express">
+              <span class="radio-card__body">
+                <span class="radio-card__title">Express delivery</span>
+                <span class="radio-card__sub">Next working day if ordered before 14:00</span>
+              </span>
+              <span class="radio-card__price">$19.00</span>
+            </label>
+          </div>
+          <div class="delivery-check">
+            <div class="opt-group__head"><span>Estimated arrival</span><span class="opt-group__size">San Francisco, 94103</span></div>
+            <p class="body-sm" style="margin:0" id="etaText">Tuesday, 16 December – Thursday, 18 December</p>
+          </div>
+          <div class="checkout-nav">
+            <button class="btn btn--secondary" type="button" data-prev>Back</button>
+            <button class="btn btn--primary" type="button" data-next>Continue to payment
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </section>
+
+        <!-- Step 4 -->
+        <section class="checkout-pane" aria-label="Payment">
+          <h2>Payment</h2>
+          <p>All transactions are encrypted. NEXORA never stores card numbers.</p>
+          <div class="radio-list">
+            <label class="radio-card is-checked">
+              <input type="radio" name="payment" value="card" checked>
+              <span class="radio-card__body">
+                <span class="radio-card__title">Credit or debit card</span>
+                <span class="radio-card__sub">Visa, Mastercard, American Express</span>
+              </span>
+              <span class="radio-card__price">Secure</span>
+            </label>
+            <div class="pay-panel is-open" id="pay-card">
+              <div class="form-grid">
+                <div class="field col-2">
+                  <label for="cardNumber">Card number</label>
+                  <input class="input" id="cardNumber" inputmode="numeric" placeholder="4242 4242 4242 4242" autocomplete="cc-number">
+                  <span class="field__error">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.3h.01"/></svg>
+                    Enter a valid card number.
+                  </span>
+                </div>
+                <div class="field">
+                  <label for="cardExpiry">Expiry date</label>
+                  <input class="input" id="cardExpiry" placeholder="MM / YY" autocomplete="cc-exp">
+                </div>
+                <div class="field">
+                  <label for="cardCvc">Security code</label>
+                  <input class="input" id="cardCvc" placeholder="123" inputmode="numeric" autocomplete="cc-csc">
+                </div>
+                <div class="field col-2">
+                  <label for="cardName">Name on card</label>
+                  <input class="input" id="cardName" placeholder="Alex Rivera" autocomplete="cc-name">
+                </div>
+              </div>
+            </div>
+
+            <label class="radio-card">
+              <input type="radio" name="payment" value="upi">
+              <span class="radio-card__body">
+                <span class="radio-card__title">UPI</span>
+                <span class="radio-card__sub">Pay by UPI ID or QR code</span>
+              </span>
+            </label>
+            <div class="pay-panel" id="pay-upi">
+              <div class="field">
+                <label for="upiId">UPI ID</label>
+                <input class="input" id="upiId" placeholder="name@bank">
+              </div>
+            </div>
+
+            <label class="radio-card">
+              <input type="radio" name="payment" value="netbanking">
+              <span class="radio-card__body">
+                <span class="radio-card__title">Net banking</span>
+                <span class="radio-card__sub">All major banks supported</span>
+              </span>
+            </label>
+            <div class="pay-panel" id="pay-netbanking">
+              <div class="field">
+                <label for="bank">Select your bank</label>
+                <select class="select" id="bank">
+                  <option>HDFC Bank</option>
+                  <option>ICICI Bank</option>
+                  <option>State Bank of India</option>
+                  <option>Axis Bank</option>
+                </select>
+              </div>
+            </div>
+
+            <label class="radio-card">
+              <input type="radio" name="payment" value="wallet">
+              <span class="radio-card__body">
+                <span class="radio-card__title">Digital wallet</span>
+                <span class="radio-card__sub">PayPal, Apple Pay, Google Pay</span>
+              </span>
+            </label>
+            <div class="pay-panel" id="pay-wallet">
+              <p class="body-sm" style="margin:0">You will be redirected to your wallet to approve the payment.</p>
+            </div>
+
+            <label class="radio-card">
+              <input type="radio" name="payment" value="cod">
+              <span class="radio-card__body">
+                <span class="radio-card__title">Cash on delivery</span>
+                <span class="radio-card__sub">Available for orders under $400 in selected areas</span>
+              </span>
+            </label>
+          </div>
+          <p class="secure-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5" rx="2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>
+            256-bit TLS encryption · PCI DSS compliant · 3-D Secure
+          </p>
+          <div class="checkout-nav">
+            <button class="btn btn--secondary" type="button" data-prev>Back</button>
+            <button class="btn btn--primary" type="button" data-next>Review order
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </section>
+
+        <!-- Step 5 -->
+        <section class="checkout-pane" aria-label="Review order">
+          <h2>Review your order</h2>
+          <p>One last look before we pack it.</p>
+
+          <div class="review-block">
+            <div class="review-block__head">Contact <button type="button" data-goto="0">Edit</button></div>
+            <div id="reviewContact">alex.rivera@example.com · +1 415 555 0132</div>
+          </div>
+          <div class="review-block">
+            <div class="review-block__head">Shipping address <button type="button" data-goto="1">Edit</button></div>
+            <div id="reviewAddress">1200 Market Street, Apt 4B, San Francisco, California 94103, United States</div>
+          </div>
+          <div class="review-block">
+            <div class="review-block__head">Delivery <button type="button" data-goto="2">Edit</button></div>
+            <div id="reviewDelivery">Standard delivery · 2–4 working days · arrives 16–18 December</div>
+          </div>
+          <div class="review-block">
+            <div class="review-block__head">Payment <button type="button" data-goto="3">Edit</button></div>
+            <div id="reviewPayment">Card ending 4242 · billed on dispatch</div>
+          </div>
+          <div class="review-block">
+            <div class="review-block__head">Items</div>
+            <div id="reviewItems" class="order-lines"></div>
+          </div>
+
+          <label class="check"><input type="checkbox" id="terms" required> I agree to the <a class="textlink" href="#">terms of sale</a> and the <a class="textlink" href="#">returns policy</a>.</label>
+
+          <div class="checkout-nav">
+            <button class="btn btn--secondary" type="button" data-prev>Back</button>
+            <button class="btn btn--primary btn--lg" type="button" id="placeOrder">Place order · <span id="placeTotal">$0.00</span></button>
+          </div>
+          <p class="legal">This is a design prototype. No payment is taken and no order is shipped.</p>
+        </section>
+      </div>
+
+      <aside class="checkout-summary" id="checkoutSummary" aria-label="Order summary"></aside>
+    </form>
+  </main>
+
+  <div id="appFooter"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

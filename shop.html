@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop all products — NEXORA</title>
+  <meta name="description" content="Browse the full NEXORA range: audio, wearables, smart home and accessories. Filter by category, price, colour and rating.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/system.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/motion.css">
+</head>
+<body data-page="shop">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="appHeader"></div>
+
+  <main id="main">
+    <section class="shop-hero" aria-labelledby="shopTitle">
+      <div class="shop-hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          <a href="shop.html">Shop</a>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          <span id="shopCrumb" aria-current="page">All products</span>
+        </nav>
+        <div class="shop-hero__row">
+          <div>
+            <h1 id="shopTitle">All products</h1>
+            <p id="shopDesc">Every NEXORA product, in one place. Filter by category, colour, price and rating.</p>
+          </div>
+          <span class="shop-hero__count" id="resultCount">8 products</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker ticker--slim" aria-hidden="true">
+      <div class="ticker__track">
+        <span>Free returns for 30 days</span><i>✦</i>
+        <span>Carbon-neutral delivery</span><i>✦</i>
+        <span>Two-year warranty</span><i>✦</i>
+        <span>Built in small runs</span><i>✦</i>
+        <span>Plastic-free packaging</span><i>✦</i>
+        <span>Rated 4.9 by 1,240 owners</span><i>✦</i>
+        <span>Free returns for 30 days</span><i>✦</i>
+        <span>Carbon-neutral delivery</span><i>✦</i>
+        <span>Two-year warranty</span><i>✦</i>
+        <span>Built in small runs</span><i>✦</i>
+        <span>Plastic-free packaging</span><i>✦</i>
+        <span>Rated 4.9 by 1,240 owners</span><i>✦</i>
+      </div>
+    </div>
+
+    <div class="container shop">
+      <aside class="filters" id="filters" aria-label="Product filters"></aside>
+
+      <div>
+        <div class="shop__toolbar">
+          <div class="shop__toolbar-left">
+            <button class="btn btn--secondary btn--sm filter-btn" id="filtersOpen">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 7h16M7 12h10M10 17h4"/></svg>
+              Filters
+            </button>
+            <span class="tiny muted">Prices include tax</span>
+          </div>
+          <div class="shop__sort">
+            <label for="sortSelect">Sort by</label>
+            <select class="select" id="sortSelect">
+              <option value="recommended">Recommended</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="newest">Newest</option>
+              <option value="best">Best Selling</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="active-filters" id="activeFilters"></div>
+
+        <div class="shop__results">
+          <div class="product-grid product-grid--3" id="shopGrid"></div>
+          <div class="empty-state" id="shopEmpty" hidden>
+            <span class="empty-state__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+            </span>
+            <h4>No products match these filters</h4>
+            <p>Try a wider price range, or remove a colour. The full range is only eight products deep.</p>
+            <div class="row gap-12 wrap" style="justify-content:center">
+              <a class="btn btn--primary" href="shop.html">Clear all filters</a>
+              <a class="btn btn--secondary" href="contact.html">Ask support</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="load-more" id="loadMore" style="display:none">
+          <span class="tiny muted" id="loadMoreText">Showing 6 of 8 products</span>
+          <div class="load-more__bar"><i id="loadMoreBar" style="width:75%"></i></div>
+          <button class="btn btn--secondary" id="loadMoreBtn">Load more products</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Category content -->
+    <section class="section-tight" style="border-top:1px solid var(--line)">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__text">
+            <span class="eyebrow reveal">Not sure where to start?</span>
+            <h2 class="reveal">Three ways to narrow it down.</h2>
+          </div>
+        </div>
+        <div class="values-grid">
+          <article class="value-card reveal" style="--d:0ms">
+            <span class="value-card__num">01 — LISTEN</span>
+            <h4>Audio first</h4>
+            <p>Start with the Aura One if you listen for hours, or the Buds Pro if you listen on the move.</p>
+            <a class="textlink" href="shop.html?cat=audio">Shop audio</a>
+          </article>
+          <article class="value-card reveal" style="--d:90ms">
+            <span class="value-card__num">02 — WEAR</span>
+            <h4>Quiet tracking</h4>
+            <p>The Halo Watch shows time, recovery and sleep, and asks nothing else of you.</p>
+            <a class="textlink" href="shop.html?cat=wearables">Shop wearables</a>
+          </article>
+          <article class="value-card reveal" style="--d:180ms">
+            <span class="value-card__num">03 — SET UP</span>
+            <h4>Desk and home</h4>
+            <p>Tempo for the room, Rise for the desk, Slate for the typing. Small pieces, carefully made.</p>
+            <a class="textlink" href="shop.html?cat=accessories">Shop accessories</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="appFooter"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Track your order — NEXORA</title>
+  <meta name="description" content="Follow your NEXORA order from the studio to your door.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/system.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/motion.css">
+</head>
+<body data-page="tracking">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="appHeader"></div>
+
+  <main id="main">
+    <div class="page-head">
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          <span aria-current="page">Track order</span>
+        </nav>
+        <div class="page-head__row">
+          <div>
+            <h1>Track your order</h1>
+            <p>Enter an order number and the email used at checkout. It starts with NX-.</p>
+          </div>
+          <span class="row gap-8 tiny muted">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2.5 7.5h11v9h-11z"/><path d="M13.5 11H18l3 3v2.5h-7.5"/><circle cx="6.5" cy="18" r="1.6"/><circle cx="17.5" cy="18" r="1.6"/></svg>
+            Courier: DHL Express
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <form class="track-lookup" id="trackForm" novalidate style="margin-top:24px">
+        <div class="field">
+          <label for="trackNumber">Order number</label>
+          <input class="input" id="trackNumber" placeholder="NX-2026-4471">
+          <span class="field__hint">Find it in your confirmation email.</span>
+        </div>
+        <div class="field">
+          <label for="trackEmail">Email address</label>
+          <input class="input" id="trackEmail" type="email" placeholder="you@example.com">
+        </div>
+        <button class="btn btn--primary" type="submit">Track order</button>
+      </form>
+    </div>
+
+    <div class="container track-layout" id="trackResult" hidden>
+      <div>
+        <div class="row between wrap gap-16" style="padding-bottom:20px;border-bottom:1px solid var(--line)">
+          <div>
+            <span class="tiny muted">Order</span>
+            <h2 style="font-size:24px" id="trackOrderNo">NX-2026-4471</h2>
+            <p class="body-sm muted">Placed 2 December 2026 · 2 items · $598.20</p>
+          </div>
+          <span class="badge badge--ok">In transit</span>
+        </div>
+
+        <div style="padding-block:32px">
+          <div class="row between wrap gap-12" style="margin-bottom:24px">
+            <div>
+              <span class="eyebrow">Estimated delivery</span>
+              <h3 style="font-size:22px;margin-top:4px">Thursday, 18 December</h3>
+            </div>
+            <div style="text-align:right">
+              <span class="eyebrow">Tracking number</span>
+              <p class="body-sm" style="margin-top:4px">DHL 4471 8820 1934</p>
+            </div>
+          </div>
+
+          <div class="timeline">
+            <div class="tl-item is-done">
+              <span class="tl-item__dot"></span>
+              <div class="tl-item__body">
+                <strong>Order confirmed</strong>
+                <span>2 December, 09:14</span>
+                <p>Payment received. Receipt sent to alex.rivera@example.com.</p>
+              </div>
+            </div>
+            <div class="tl-item is-done">
+              <span class="tl-item__dot"></span>
+              <div class="tl-item__body">
+                <strong>Packed in Copenhagen</strong>
+                <span>2 December, 16:40</span>
+                <p>Inspected, wrapped in recycled felt and sealed without plastic.</p>
+              </div>
+            </div>
+            <div class="tl-item is-current">
+              <span class="tl-item__dot"></span>
+              <div class="tl-item__body">
+                <strong>In transit</strong>
+                <span>4 December, 07:05 · Copenhagen sorting centre</span>
+                <p>Departed the origin facility. Next stop: San Francisco.</p>
+              </div>
+            </div>
+            <div class="tl-item">
+              <span class="tl-item__dot"></span>
+              <div class="tl-item__body">
+                <strong>Out for delivery</strong>
+                <span>Expected Thursday, 18 December</span>
+              </div>
+            </div>
+            <div class="tl-item">
+              <span class="tl-item__dot"></span>
+              <div class="tl-item__body">
+                <strong>Delivered</strong>
+                <span>Signature not required</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel__head"><h4>Items in this order</h4><a class="tiny textlink" href="account.html">Order details</a></div>
+          <div class="order-lines">
+            <div class="order-line">
+              <img src="assets/img/headphones.jpg" alt="Aura One Headphones">
+              <div class="order-line__body"><strong>Aura One Headphones</strong><span>Graphite · Qty 1</span></div>
+              <span class="order-line__price">$549.00</span>
+            </div>
+            <div class="order-line">
+              <img src="assets/img/earbuds.jpg" alt="Aura Buds Pro">
+              <div class="order-line__body"><strong>Aura Buds Pro</strong><span>Mist · Qty 1</span></div>
+              <span class="order-line__price">$229.00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="stack gap-16">
+        <div class="summary-card" style="position:static">
+          <h4>Delivery address</h4>
+          <p class="body-sm">Alex Rivera<br>1200 Market Street, Apt 4B<br>San Francisco, California 94103<br>United States</p>
+          <div class="divider"></div>
+          <div class="summary-row"><span>Delivery method</span><span>Standard, 2–4 days</span></div>
+          <div class="summary-row"><span>Shipping</span><span>Free</span></div>
+          <div class="summary-row summary-row--total"><span>Total paid</span><span>$598.20</span></div>
+          <button class="btn btn--secondary btn--block" type="button" data-toast="Delivery instructions saved">Change delivery instructions</button>
+        </div>
+        <div class="panel">
+          <h4>Need help with this order?</h4>
+          <p class="body-sm" style="margin:0">Our care team answers in under 4 hours, Monday to Saturday.</p>
+          <a class="btn btn--primary btn--sm" href="contact.html">Contact support</a>
+          <a class="tiny textlink" href="faq.html#shipping">Read shipping help</a>
+        </div>
+      </aside>
+    </div>
+
+    <section class="section-tight" style="padding-bottom:96px">
+      <div class="container">
+        <div class="support-cards">
+          <article class="support-card">
+            <span class="support-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 13v-1a8 8 0 0 1 16 0v1"/><rect x="2.5" y="13" width="4" height="6" rx="1.6"/><rect x="17.5" y="13" width="4" height="6" rx="1.6"/><path d="M20 19v.5a2.5 2.5 0 0 1-2.5 2.5H13"/></svg></span>
+            <h5>Delivery delayed?</h5>
+            <p>If the courier misses the estimate, we rebook at no cost.</p>
+            <a href="contact.html">Talk to support</a>
+          </article>
+          <article class="support-card">
+            <span class="support-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8"/><path d="M20 4v4h-4"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 16"/><path d="M4 20v-4h4"/></svg></span>
+            <h5>Change your address</h5>
+            <p>Before the parcel leaves the studio, we can still redirect it.</p>
+            <a href="faq.html#shipping">Read the policy</a>
+          </article>
+          <article class="support-card">
+            <span class="support-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3l7 3v6c0 4.4-3 7.2-7 9-4-1.8-7-4.6-7-9V6l7-3Z"/></svg></span>
+            <h5>Warranty and repairs</h5>
+            <p>Register a product, or book a repair with our technicians.</p>
+            <a href="faq.html#products">Warranty details</a>
+          </article>
+          <article class="support-card">
+            <span class="support-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3 3.5 7.5v9L12 21l8.5-4.5v-9L12 3Z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9"/></svg></span>
+            <h5>Start a return</h5>
+            <p>30 days to change your mind. We send a prepaid label.</p>
+            <a href="faq.html#returns">Return a product</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="appFooter"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
