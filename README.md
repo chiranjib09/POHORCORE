@@ -9,6 +9,13 @@ a pale blue-grey accent, Inter for text and Manrope for display type. The home,
 shop and product pages use a scroll-driven motion layer with a sticky hero
 scene, a ticker band, big display type and reveal-on-scroll sections.
 
+## Live site
+
+- Vercel: <https://nexora-nine-orpin.vercel.app>
+- GitHub Pages: <https://chiranjib09.github.io/NEXORA/>
+
+Each push to `main` deploys to Vercel automatically.
+
 ## Preview
 
 Screenshots from a 1440 px desktop window and a 390 px mobile window. The
