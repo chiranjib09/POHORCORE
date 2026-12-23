@@ -31,4 +31,4 @@ http
       res.end(data);
     });
   })
-  .listen(4321, '127.0.0.1', () => console.log('NEXORA preview on http://127.0.0.1:4321'));
+  .listen(4321, '127.0.0.1', () => console.log('POHORCORE preview on http://127.0.0.1:4321'));
