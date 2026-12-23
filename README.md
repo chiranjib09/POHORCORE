@@ -12,7 +12,7 @@ scene, a ticker band, big display type and reveal-on-scroll sections.
 ## Live site
 
 - Vercel: <https://nexora-nine-orpin.vercel.app>
-- GitHub Pages: <https://chiranjib09.github.io/NEXORA/>
+- GitHub Pages: <https://chiranjib09.github.io/POHORCORE/>
 
 Each push to `main` deploys to Vercel automatically.
 
