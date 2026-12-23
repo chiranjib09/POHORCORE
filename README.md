@@ -1,6 +1,6 @@
-# NEXORA — Technology, Refined.
+# POHORCORE — Technology, Refined.
 
-NEXORA is a fictional consumer-technology brand. This repository holds its
+POHORCORE is a fictional consumer-technology brand. This repository holds its
 storefront: a 14-page static website prototype built with plain HTML, CSS and
 JavaScript. There is no framework, no build step and no backend.
 
@@ -26,8 +26,8 @@ motion is a still image here. Run the site locally to see it move.
 | ![Home page hero with the large headline](screenshots/home-hero.png) | ![Home page product cards that fan out on scroll](screenshots/home-scroll-cards.png) |
 | ![Home page manifesto with words lit up on scroll](screenshots/home-manifesto.png) | ![Home page finale with the oversized wordmark](screenshots/home-finale.png) |
 | ![Shop page with large title, ticker band and product grid](screenshots/shop.png) | ![Product page with large title, gallery and buy panel](screenshots/product.png) |
-| ![Product page ticker band and revealed section](screenshots/product-section.png) | ![Product page on mobile](screenshots/product-mobile.png) |
-| ![Home page on mobile](screenshots/home-mobile.png) | |
+| ![Product page specifications section](screenshots/product-section.png) | ![Product page on mobile](screenshots/product-mobile.png) |
+| ![Home page on mobile](screenshots/home-mobile.png) | ![Shop page on mobile](screenshots/shop-mobile.png) |
 
 ## Run it locally
 
@@ -61,7 +61,7 @@ always resolve.
 | Product detail | `product.html` | Rendered by script from `?id=<product>`: gallery with zoom, colour and quantity, add to cart, buy now, delivery PIN check, tabs, specs, compare, reviews, FAQ and related products |
 | Search results | `search.html` | Results for `?q=<term>` with suggestions and an empty state |
 | Wishlist | `wishlist.html` | Saved products stored in the browser |
-| Cart | `cart.html` | Quantity controls, remove, save for later, promo code (`NEXORA10` gives 10% off), free-shipping progress and totals |
+| Cart | `cart.html` | Quantity controls, remove, save for later, promo code (`POHORCORE10` gives 10% off), free-shipping progress and totals |
 | Checkout | `checkout.html` | Five steps: contact, delivery, shipping method, payment and review, with validation and an order summary |
 | Order confirmation | `order-confirmation.html` | Shows the order number and items after checkout |
 | Order tracking | `tracking.html` | Tracking form and delivery timeline |

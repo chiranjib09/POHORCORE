@@ -1,5 +1,5 @@
 /* ==========================================================================
-   NEXORA — application shell + shopping logic
+   POHORCORE — application shell + shopping logic
    ========================================================================== */
 (function () {
   'use strict';
@@ -135,7 +135,7 @@
       <div class="container header__inner">
         <div class="header__left">
           <button class="icon-btn menu-btn" id="menuOpen" aria-label="Open menu" aria-expanded="false">${icon('menu')}</button>
-          <a class="logo" href="index.html" aria-label="NEXORA home">NEXORA</a>
+          <a class="logo" href="index.html" aria-label="POHORCORE home">POHORCORE</a>
         </div>
         <nav class="nav" aria-label="Primary">
           <ul class="nav__list">
@@ -186,17 +186,17 @@
   function footerHTML() {
     return `
     <footer class="site-footer">
-      <div class="footer__mark" aria-hidden="true">NEXORA</div>
+      <div class="footer__mark" aria-hidden="true">POHORCORE</div>
       <div class="container">
         <div class="footer__top">
           <div class="footer__brand">
-            <a class="logo logo--footer" href="index.html">NEXORA</a>
+            <a class="logo logo--footer" href="index.html">POHORCORE</a>
             <p>Thoughtfully designed technology for everyday life. Made in small runs, built to last, and supported by people who use the products.</p>
             <div class="footer__socials">
-              <a href="#" aria-label="NEXORA on Instagram">${icon('instagram')}</a>
-              <a href="#" aria-label="NEXORA on X">${icon('x')}</a>
-              <a href="#" aria-label="NEXORA on YouTube">${icon('youtube')}</a>
-              <a href="#" aria-label="NEXORA on LinkedIn">${icon('linkedin')}</a>
+              <a href="#" aria-label="POHORCORE on Instagram">${icon('instagram')}</a>
+              <a href="#" aria-label="POHORCORE on X">${icon('x')}</a>
+              <a href="#" aria-label="POHORCORE on YouTube">${icon('youtube')}</a>
+              <a href="#" aria-label="POHORCORE on LinkedIn">${icon('linkedin')}</a>
             </div>
           </div>
           <div class="footer__col">
@@ -222,7 +222,7 @@
             </ul>
           </div>
           <div class="footer__col">
-            <h5>About NEXORA</h5>
+            <h5>About POHORCORE</h5>
             <ul>
               <li><a href="about.html">Our story</a></li>
               <li><a href="about.html#design">Design principles</a></li>
@@ -251,7 +251,7 @@
           </div>
         </div>
         <div class="footer__bottom">
-          <span>© 2026 NEXORA. All rights reserved.</span>
+          <span>© 2026 POHORCORE. All rights reserved.</span>
           <div class="footer__legal">
             <a href="#">Privacy policy</a>
             <a href="#">Terms of sale</a>
@@ -268,7 +268,7 @@
   <div class="drawer-backdrop" id="drawerBackdrop"></div>
   <aside class="drawer" id="mobileDrawer" aria-label="Mobile menu" aria-hidden="true">
     <div class="drawer__head">
-      <a class="logo" href="index.html">NEXORA</a>
+      <a class="logo" href="index.html">POHORCORE</a>
       <button class="icon-btn" id="menuClose" aria-label="Close menu">${icon('close')}</button>
     </div>
     <div class="drawer__body">
@@ -292,7 +292,7 @@
 
   const searchHTML = `
   <div class="overlay-backdrop" id="searchBackdrop"></div>
-  <div class="search-overlay" id="searchOverlay" role="dialog" aria-modal="true" aria-label="Search NEXORA" aria-hidden="true">
+  <div class="search-overlay" id="searchOverlay" role="dialog" aria-modal="true" aria-label="Search POHORCORE" aria-hidden="true">
     <div class="container search-overlay__inner">
       <button class="icon-btn search-overlay__close" id="searchClose" aria-label="Close search">${icon('close')}</button>
       <form class="search-field" id="searchForm" role="search">
@@ -528,7 +528,7 @@
   function summaryRows(t) {
     return `
       <div class="summary-row"><span>Subtotal</span><span>${money(t.subtotal)}</span></div>
-      ${t.discount ? `<div class="summary-row" style="color:var(--ok)"><span>Discount (NEXORA10)</span><span>−${money(t.discount)}</span></div>` : ''}
+      ${t.discount ? `<div class="summary-row" style="color:var(--ok)"><span>Discount (POHORCORE10)</span><span>−${money(t.discount)}</span></div>` : ''}
       <div class="summary-row"><span>Shipping</span><span>${t.shipping === 0 ? 'Free' : money(t.shipping)}</span></div>
       <div class="summary-row"><span>Estimated tax</span><span>${money(t.tax)}</span></div>
       <div class="summary-row summary-row--total"><span>Total</span><span>${money(t.total)}</span></div>`;
@@ -827,11 +827,11 @@
         if (titleEl) titleEl.textContent = f.collection === 'new' ? 'New arrivals' : f.collection === 'bestsellers' ? 'Best sellers' : 'All products';
         if (descEl) descEl.textContent =
           f.collection === 'new'
-            ? 'The newest additions to the NEXORA range, released in small runs.'
-            : 'Every NEXORA product, in one place. Filter by category, colour, price and rating.';
+            ? 'The newest additions to the POHORCORE range, released in small runs.'
+            : 'Every POHORCORE product, in one place. Filter by category, colour, price and rating.';
         if (crumbEl) crumbEl.textContent = f.collection === 'new' ? 'New arrivals' : 'All products';
       }
-      document.title = `${titleEl ? titleEl.textContent : 'Shop'} — NEXORA`;
+      document.title = `${titleEl ? titleEl.textContent : 'Shop'} — POHORCORE`;
     }
 
     function match(p) {
@@ -1049,7 +1049,7 @@
     if (!root) return;
     const id = new URLSearchParams(location.search).get('id') || 'aura-one';
     const p = byId(id) || P[0];
-    document.title = `${p.name} — NEXORA`;
+    document.title = `${p.name} — POHORCORE`;
     const inWish = STATE.wish.includes(p.id);
     const off = p.was ? Math.round((1 - p.price / p.was) * 100) : 0;
     const related = P.filter((x) => x.id !== p.id && x.catSlug === p.catSlug).concat(P.filter((x) => x.id !== p.id && x.catSlug !== p.catSlug)).slice(0, 4);
@@ -1138,7 +1138,7 @@
               <div class="pdp__perks">
                 <div class="perk">${icon('truck')}<div><strong>Free standard shipping</strong><span>On orders over $150. Express available at checkout.</span></div></div>
                 <div class="perk">${icon('refresh')}<div><strong>30-day returns</strong><span>Send it back for free within 30 days, in any condition.</span></div></div>
-                <div class="perk">${icon('shield')}<div><strong>${p.warranty} warranty</strong><span>Covered by NEXORA Care, with repairs by our own technicians.</span></div></div>
+                <div class="perk">${icon('shield')}<div><strong>${p.warranty} warranty</strong><span>Covered by POHORCORE Care, with repairs by our own technicians.</span></div></div>
               </div>
             </div>
           </div>
@@ -1271,8 +1271,8 @@
                 ${[
                   ['How long does delivery take?', 'Standard delivery lands in 2–4 working days, and express is next-day for orders placed before 14:00. Both are free over $150.'],
                   ['Can I return it if I do not like it?', 'Yes. You have 30 days from delivery to send it back, even if you have used it. We email a prepaid label.'],
-                  ['Is the warranty international?', `The ${p.warranty} warranty applies in every country we ship to. Repairs are handled by NEXORA technicians.`],
-                  ['Does it work with iOS and Android?', 'Yes. The NEXORA app is available for both, with firmware updates, EQ and device pairing.']
+                  ['Is the warranty international?', `The ${p.warranty} warranty applies in every country we ship to. Repairs are handled by POHORCORE technicians.`],
+                  ['Does it work with iOS and Android?', 'Yes. The POHORCORE app is available for both, with firmware updates, EQ and device pairing.']
                 ].map(([q, a], i) => `
                   <div class="acc__item ${i === 0 ? 'is-open' : ''}">
                     <button class="acc__btn" aria-expanded="${i === 0}"><span>${q}</span><span class="acc__icon"></span></button>
@@ -1448,10 +1448,10 @@
               <p>${remaining > 0 ? `Add ${money(remaining)} more for free standard shipping.` : 'Free standard shipping unlocked.'}</p>
             </div>
             <div class="promo-field">
-              <input class="input" id="promoInput" placeholder="Promo code" aria-label="Promo code" value="${STATE.promo ? 'NEXORA10' : ''}">
+              <input class="input" id="promoInput" placeholder="Promo code" aria-label="Promo code" value="${STATE.promo ? 'POHORCORE10' : ''}">
               <button class="btn btn--secondary" id="promoApply">Apply</button>
             </div>
-            <p class="promo-ok" id="promoOk" style="${STATE.promo ? 'display:flex' : ''}">${icon('check')} Code NEXORA10 applied: 10% off</p>
+            <p class="promo-ok" id="promoOk" style="${STATE.promo ? 'display:flex' : ''}">${icon('check')} Code POHORCORE10 applied: 10% off</p>
             <div class="divider"></div>
             ${summaryRows(t)}
             <p class="summary-note">${icon('lock')} Secure checkout · encrypted payment</p>
@@ -1502,13 +1502,13 @@
       if (apply) {
         apply.addEventListener('click', () => {
           const v = $('#promoInput').value.trim().toUpperCase();
-          if (v === 'NEXORA10') {
-            STATE.promo = 'NEXORA10';
+          if (v === 'POHORCORE10') {
+            STATE.promo = 'POHORCORE10';
             store.set('promo', STATE.promo);
             toast({ title: 'Promo code applied', text: '10% off your order.' });
             render();
           } else {
-            toast({ title: 'Code not recognised', text: 'Try NEXORA10 for 10% off.', type: 'err' });
+            toast({ title: 'Code not recognised', text: 'Try POHORCORE10 for 10% off.', type: 'err' });
           }
         });
       }
@@ -1682,7 +1682,7 @@
         const order = {
           id: 'NX-' + new Date().getFullYear() + '-' + String(Math.floor(1000 + Math.random() * 8999)),
           email: $('#email')?.value || 'you@example.com',
-          name: $('#fullName')?.value || 'NEXORA customer',
+          name: $('#fullName')?.value || 'POHORCORE customer',
           address: [$('#address')?.value, $('#city')?.value, $('#state')?.value, $('#postal')?.value, $('#country')?.value].filter(Boolean).join(', '),
           method,
           payment,
@@ -1750,7 +1750,7 @@
           <a class="btn btn--primary" href="tracking.html">Track this order ${icon('arrowRight')}</a>
           <a class="btn btn--secondary" href="shop.html">Continue shopping</a>
         </div>
-        <p class="legal mt-16">Need help? Email care@nexora.com or call +1 415 555 0132, Monday to Saturday.</p>
+        <p class="legal mt-16">Need help? Email care@pohorcore.com or call +1 415 555 0132, Monday to Saturday.</p>
       </div>`;
   }
 
@@ -1807,7 +1807,7 @@
     const empty = $('#searchEmpty');
     const term = q.toLowerCase();
     const results = P.filter((p) => !term || [p.name, p.cat, p.spec, p.desc].join(' ').toLowerCase().includes(term));
-    if (title) title.textContent = q ? `Results for “${q}”` : 'Search NEXORA';
+    if (title) title.textContent = q ? `Results for “${q}”` : 'Search POHORCORE';
     if (count) count.textContent = `${results.length} product${results.length === 1 ? '' : 's'} found`;
     grid.innerHTML = results.map(productCard).join('');
     if (empty) empty.hidden = results.length !== 0;
@@ -2132,7 +2132,7 @@
         }
         const kind = form.dataset.form;
         if (kind === 'newsletter') {
-          toast({ title: 'You are on the list', text: 'Look out for the next NEXORA note.' });
+          toast({ title: 'You are on the list', text: 'Look out for the next POHORCORE note.' });
         } else if (kind === 'contact') {
           toast({ title: 'Message sent', text: 'Our care team replies within four hours.' });
         } else {

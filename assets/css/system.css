@@ -1,5 +1,5 @@
 /* ==========================================================================
-   NEXORA — Design System
+   POHORCORE — Design System
    Tokens, typography, layout primitives, navigation, forms, components
    ========================================================================== */
 
@@ -333,9 +333,9 @@ h5 { font-size: 15px; letter-spacing: -0.005em; }
 }
 .logo {
   font-family: var(--font-display);
-  font-size: 19px;
+  font-size: 17px;
   font-weight: 800;
-  letter-spacing: 0.24em;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   line-height: 1;
   padding-right: 2px;

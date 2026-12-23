@@ -1,5 +1,5 @@
 /* ==========================================================================
-   NEXORA — Motion layer
+   POHORCORE — Motion layer
    Scroll-driven home stage, ticker, worlds list, manifesto, finale,
    shared page motion (progress bar, header, page enter, footer mark)
    ========================================================================== */
@@ -48,7 +48,7 @@ body { animation: nx-page-in 520ms ease both; }
 .footer__mark {
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: clamp(64px, 19vw, 300px);
+  font-size: clamp(40px, 13vw, 205px);
   line-height: 0.9;
   letter-spacing: -0.055em;
   text-align: center;
@@ -533,7 +533,7 @@ body { animation: nx-page-in 520ms ease both; }
   font-family: var(--font-display);
   font-weight: 800;
   text-transform: uppercase;
-  font-size: clamp(84px, 23vw, 348px);
+  font-size: clamp(56px, 15vw, 230px);
   line-height: 0.74;
   letter-spacing: -0.06em;
   color: var(--ink);

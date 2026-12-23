@@ -1,4 +1,4 @@
-/* NEXORA — product catalogue (prototype data) */
+/* POHORCORE — product catalogue (prototype data) */
 window.NX_PRODUCTS = [
   {
     id: 'aura-one',

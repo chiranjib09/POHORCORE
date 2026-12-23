@@ -1,5 +1,5 @@
 /* ==========================================================================
-   NEXORA — Page patterns
+   POHORCORE — Page patterns
    ========================================================================== */
 
 /* ---------- Home: hero ---------- */
@@ -763,7 +763,7 @@
   body { font-size: 14.5px; }
   .announce__side, .announce__msg:not(:first-child) { display: none; }
   .announce__inner { justify-content: center; }
-  .logo { font-size: 17px; letter-spacing: 0.2em; }
+  .logo { font-size: 14px; letter-spacing: 0.12em; }
   .hero h1 { font-size: 42px; }
   .hero__lede { font-size: 15px; }
   .hero__ctas { width: 100%; }
