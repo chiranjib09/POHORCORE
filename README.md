@@ -100,12 +100,15 @@ The site keeps its state in `localStorage`:
 
 | Key | Holds |
 | --- | --- |
-| `nx_cart` | Bag lines |
-| `nx_wish` | Wishlist product ids |
-| `nx_later` | Saved-for-later lines |
-| `nx_promo` | Active promo code |
-| `nx_recent` | Recent searches |
-| `nx_lastOrder` | Last placed order |
+| `ph_cart` | Bag lines |
+| `ph_wish` | Wishlist product ids |
+| `ph_later` | Saved-for-later lines |
+| `ph_promo` | Active promo code |
+| `ph_recent` | Recent searches |
+| `ph_lastOrder` | Last placed order |
+
+Data saved under the older `nx_*` key names is copied to the new `ph_*`
+names on the first page load, then the old key is removed.
 
 All orders, payments, delivery checks and form submissions are simulated in the
 browser. Nothing is sent to a server. Clear the browser storage to reset the

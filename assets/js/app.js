@@ -14,15 +14,22 @@
   const store = {
     get(key, fallback) {
       try {
-        const raw = localStorage.getItem('nx_' + key);
-        return raw === null ? fallback : JSON.parse(raw);
+        const raw = localStorage.getItem('ph_' + key);
+        if (raw !== null) return JSON.parse(raw);
+        const old = localStorage.getItem('nx_' + key);
+        if (old !== null) {
+          localStorage.setItem('ph_' + key, old);
+          localStorage.removeItem('nx_' + key);
+          return JSON.parse(old);
+        }
+        return fallback;
       } catch (e) {
         return fallback;
       }
     },
     set(key, value) {
       try {
-        localStorage.setItem('nx_' + key, JSON.stringify(value));
+        localStorage.setItem('ph_' + key, JSON.stringify(value));
       } catch (e) {}
     }
   };
@@ -1190,7 +1197,7 @@
                     <tr><th scope="row">Colours</th><td>${p.colors.map((c) => c.name).join(', ')}</td></tr>
                     <tr><th scope="row">In the app</th><td>EQ, firmware updates, device pairing</td></tr>
                     <tr><th scope="row">Warranty</th><td>${p.warranty}</td></tr>
-                    <tr><th scope="row">SKU</th><td>NX-${p.id.toUpperCase()}-${p.colors[0].name.slice(0, 3).toUpperCase()}</td></tr>
+                    <tr><th scope="row">SKU</th><td>PH-${p.id.toUpperCase()}-${p.colors[0].name.slice(0, 3).toUpperCase()}</td></tr>
                   </tbody>
                 </table>
               </div>
@@ -1680,7 +1687,7 @@
         const payment = document.querySelector('input[name="payment"]:checked')?.value || 'card';
         const totalsNow = totals(cartLines(), method);
         const order = {
-          id: 'NX-' + new Date().getFullYear() + '-' + String(Math.floor(1000 + Math.random() * 8999)),
+          id: 'PH-' + new Date().getFullYear() + '-' + String(Math.floor(1000 + Math.random() * 8999)),
           email: $('#email')?.value || 'you@example.com',
           name: $('#fullName')?.value || 'POHORCORE customer',
           address: [$('#address')?.value, $('#city')?.value, $('#state')?.value, $('#postal')?.value, $('#country')?.value].filter(Boolean).join(', '),
@@ -1885,7 +1892,7 @@
       const input = $('#trackNumber');
       if (!input.value.trim()) {
         input.focus();
-        toast({ title: 'Enter an order number', text: 'It starts with NX- and is in your confirmation email.', type: 'err' });
+        toast({ title: 'Enter an order number', text: 'It starts with PH- and is in your confirmation email.', type: 'err' });
         return;
       }
       const result = $('#trackResult');
